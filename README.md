@@ -1,22 +1,21 @@
-# Kiran Kumar — AI & Full-stack Portfolio
+# Kiran Kumar Kavala — OBSIDIAN / IMMERSIVE
 
-A responsive charcoal-and-gold AI engineering portfolio with real project previews, an interactive engineering focus panel, an interactive SilverHub architecture explanation, project filters and details, skill explorer and accessible light/dark themes.
+Original cinematic portfolio redesign on the existing static Vercel / GitHub Pages deployment.
+The React app is pre-rendered for search engines and works with content available without WebGL.
 
-**Live website:** https://kiran-portfolio-fawn.vercel.app/
+## Build locally
 
-## Run locally
-From the repository root run `python -m http.server 8000`, then open http://localhost:8000.
+1. Unzip `portfolio-source.zip` in the repository root (it creates `build-source/`).
+2. Run `cd build-source && npm ci && npm run build`.
+3. Run `npm run preview`, then open http://localhost:8000. The output is `index.html`, `portfolio.js`, and the lazy `scene.js`; CSS and images live at the repository root. Commit rebuilt static files and archive if modifying the source.
 
-## Edit and rebuild
-Extract `portfolio-source.zip` into the repository root to access `build-source/`.
+## Architecture
+- React + Motion: UI controls, project filters, project screenshot dialogs, accessible navigation, interactive skill categories, magnetic links.
+- Three.js: detailed, realistically lit lunar sphere using NASA colour and elevation maps, subtle orbit guides and pointer-controlled rotation. Rendering pauses offscreen or on hidden tabs; DPR and frame rate are capped, reduced-motion and mobile devices get a rendered image fallback.
+- GSAP ScrollTrigger: editorial character reveals, image and milestone transitions, scroll-triggered section motion; Lenis manages wheel smoothing on motion-enabled devices. Scroll triggers, ticker, observers, renderer and scene geometries/materials are cleaned up on unmount.
+- Real project screenshots from the public Job Hunt AI and DocChat repositories. SilverHub's interactive architecture illustration is not a screenshot and no confidential company data is included.
 
-```sh
-cd build-source
-npm ci
-npm run build
-npm run preview
-```
+The résumé, original portrait, contact links, project sources and live demonstrations are preserved. The deployed site URL is https://kiran-portfolio-fawn.vercel.app/.
 
-Update `App.jsx` for components and content or the root `portfolio.css` for styling. Build emits `index.html` and `portfolio.js`; refresh the source archive and deploy these files together. React is pre-rendered and Motion interactions respect reduced motion.
-
-SilverHub is collaborative industry work: its architecture visual is illustrative and contains no private company data or source. Job Hunt AI and DocChat project screenshots come from their public GitHub READMEs. The original professional portrait, résumé, demos and contact links are preserved.
+## Lunar artwork
+The interactive 3D Moon uses actual LRO colour and elevation data from [NASA Scientific Visualization Studio CGI Moon Kit](https://science.nasa.gov/svs/cgi-moon-kit/) (visualization #4720, Ernie Wright). The two local JPEG files are used by the Three.js scene; the WebP fallback is a rendered view generated with build-source/render_moon.py. Credit: NASA SVS / LRO. The interface, golden orbit guides and lighting are an original artistic treatment.
