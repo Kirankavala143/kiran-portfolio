@@ -22,3 +22,6 @@ The interactive 3D Moon uses actual LRO colour and elevation data from [NASA Sci
 
 ## Typography
 Self-hosted Source Serif 4 and Source Sans 3 (Adobe, SIL Open Font License 1.1). See the corresponding license text files in the repository root. No third-party font requests at runtime.
+
+## Analytics and credentials
+The chocolate dashboard images are original repository previews from [Chocolate Sales Analysis](https://github.com/Kirankavala143/Chocolate-Sales-Analysis-PowerBI). Food delivery previews are rendered pages 7 and 4 of the original [SQL report](https://github.com/Kirankavala143/sql-online-food-delivery-analysis/blob/main/SQL_Online_Food_Delivery_Analysis_Report.pdf). Both galleries remain linked to the source repositories. The six credential listings from the original October 2026 portfolio are restored, with existing additional course listings; no credential image or verification URL is fabricated.

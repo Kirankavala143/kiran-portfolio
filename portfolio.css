@@ -167,3 +167,35 @@ h3{line-height:1.16}
 @media(prefers-reduced-motion:reduce){.hero .name-line{transform:none!important;opacity:1!important}}
 .hero-meta a,.text-link,.skill-usage a,.modal-footer a,.footer-inner>a:last-child{display:inline-flex;align-items:center;gap:4px}
 .lunar-caption a svg,.achievement-list svg{vertical-align:middle}
+
+/* Project evidence and credentials: original screenshots, source links and neutral credential cards. */
+.mark{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;border:1px solid var(--mint);border-radius:4px;background:var(--ambient);padding:5px;letter-spacing:0}
+.mark svg{width:100%;height:100%;display:block}
+.footer-inner .mark{height:35px;width:35px;flex-basis:35px;padding:4px}
+.nav-links{gap:clamp(12px,1.7vw,25px)}
+.project-grid{column-gap:30px}
+.project-card.data-project{grid-column:auto;display:flex;flex-direction:column;align-items:stretch;padding:27px 0 35px;gap:19px;border-top:1px solid var(--border)}
+.project-card.data-project .project-info{order:1;width:100%;min-width:0}
+.project-card.data-project .project-visual{order:0;width:100%;min-width:0}
+.project-card.data-project h3{font-size:clamp(1.85rem,3vw,2.7rem);line-height:1.15;margin-bottom:10px}
+.project-card.data-project .screenshot-frame{aspect-ratio:16/9;display:grid;place-items:center;background:var(--secondary-bg)}
+.project-card.data-project .screenshot-frame img{width:100%;height:100%;object-fit:contain}
+.project-card.data-project .visual-caption{margin-bottom:8px;min-height:31px}
+.project-card.data-project .project-description{min-height:3.2em}
+.gallery-nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:12px}
+.gallery-nav>div{text-align:center;line-height:1.35}
+.gallery-nav>div strong{display:block;font-size:.92rem;font-weight:600}
+.gallery-nav>div span{font-size:.75rem;color:var(--muted)}
+.gallery-nav .btn{min-height:40px}
+.certificates-section{background:var(--secondary-bg)}
+.credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.credential-card{background:var(--bg);border:1px solid var(--border);padding:23px;min-height:173px;display:flex;flex-direction:column;gap:11px;transition:border-color .2s ease}
+.credential-card:hover{border-color:var(--mint)}
+.credential-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.credential-icon{display:grid;place-items:center;color:var(--mint);height:38px;width:38px;border:1px solid var(--strong-border);background:var(--ambient)}
+.credential-kind{color:var(--muted);font-size:.78rem;text-align:right}
+.credential-card h3{font:500 1.42rem/1.2 var(--editorial);letter-spacing:-.02em;margin:0;color:var(--text)}
+.credential-card p{font-size:.88rem;color:var(--muted);line-height:1.4;margin:0}
+@media(max-width:1100px){.nav-links{gap:13px}.credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-grid{column-gap:22px}.project-card.data-project .visual-caption{font-size:.73rem}}
+@media(max-width:780px){.mark{width:38px;height:38px;flex-basis:38px}.nav-links{gap:5px}.project-card.data-project{grid-column:1/-1;gap:14px;padding:23px 0}.project-card.data-project .project-description{min-height:0}.credential-card{padding:18px}.credential-card h3{font-size:1.3rem}.credential-grid{gap:12px}}
+@media(max-width:490px){.credential-grid{grid-template-columns:1fr}.credential-card{min-height:0;padding:17px;gap:9px}.gallery-nav{gap:6px}.gallery-nav .btn{padding:8px;font-size:.78rem;min-height:41px}.gallery-nav>div strong{font-size:.82rem}.project-card.data-project h3{font-size:1.95rem}.project-card.data-project .visual-caption{min-height:0}}
