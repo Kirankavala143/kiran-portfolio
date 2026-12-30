@@ -13,7 +13,7 @@ A responsive portfolio highlighting my experience in full-stack development and 
 
 ## Run locally
 
-This static site uses HTML and CSS. No build step is required.
+This static site uses HTML, CSS and vanilla JavaScript. It includes light/dark theme switching, project filters, expandable project details, a responsive navigation menu and scroll progress. No build step is required.
 
 ```bash
 git clone https://github.com/Kirankavala143/kiran-portfolio.git
