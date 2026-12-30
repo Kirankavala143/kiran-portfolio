@@ -107,3 +107,63 @@ body{font-size:16px;line-height:1.66}h1,h2,h3{font-family:var(--editorial);font-
 @media(prefers-reduced-motion:reduce){.lunar-host canvas{display:none}.lunar-fallback{opacity:1!important;transition:none}}
 @media(min-width:781px) and (max-width:1550px){.chapter-current{display:none!important}.chapter-rail{right:12px}}
 @media(max-width:780px){.chapter-rail{display:none!important}}
+
+/* Humanist typography: two professionally designed Adobe families, locally hosted.
+   Proper text kerning, mixed case and comfortable sizes replace terminal-style labels. */
+@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:400 700;font-display:swap;src:url("source-sans-3.woff2") format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400 650;font-display:swap;src:url("source-serif-4.woff2") format("woff2")}
+:root{--sans:"Source Sans 3", system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--editorial:"Source Serif 4",Georgia,serif;--mono:"Source Sans 3",system-ui,sans-serif}
+body{font-size:17px;line-height:1.65}
+h1,h2,h3{letter-spacing:-.035em;font-weight:500}
+h2{line-height:1.08;font-size:clamp(2.75rem,5vw,4.8rem)}
+h3{line-height:1.16}
+.brand{font:600 1rem/1.12 var(--sans);letter-spacing:0}
+.brand-tag{font:400 .69rem/1.1 var(--sans);letter-spacing:0;margin-top:5px}
+.mark{font:500 1.35rem var(--editorial);letter-spacing:-.04em}
+.nav-links a{font:500 .92rem var(--sans);text-transform:none;letter-spacing:0}
+.btn,.hero .btn,.contact-panel .btn{font:600 .90rem/1.2 var(--sans);letter-spacing:0;text-transform:none;gap:9px;min-height:46px}
+.nav-resume{font-size:.85rem;min-height:42px}
+.label,.mini-label,.eyebrow,.hero .eyebrow{font:600 .81rem/1.4 var(--sans);letter-spacing:.025em;text-transform:none}
+.hero-intro,.lunar-hero .hero-intro{font:600 .84rem/1.3 var(--sans);letter-spacing:0;text-transform:none;margin-bottom:23px}
+.lunar-hero .hero-copy{max-width:620px}
+.lunar-hero h1{font:500 clamp(4.7rem,8.3vw,8.8rem)/.98 var(--editorial);letter-spacing:-.04em;margin-bottom:22px;font-optical-sizing:auto}
+.lunar-hero .name-top{font:500 clamp(1.65rem,3vw,3.2rem)/1.15 var(--editorial);letter-spacing:.04em;margin-bottom:10px}
+.lunar-hero .name-bottom{max-width:none;display:block;line-height:.98;letter-spacing:-.045em}
+.name-line{display:block}
+.name-punctuation{color:#c6a66b;-webkit-text-fill-color:#c6a66b}
+.lunar-hero .hero-role{font:600 clamp(1rem,1.35vw,1.22rem)/1.45 var(--sans);letter-spacing:0;text-transform:none;color:#e8d8b5;gap:6px}
+.lunar-hero .hero-lead{font-size:clamp(1.03rem,1.35vw,1.18rem);line-height:1.60;max-width:50ch}
+.hero-meta,.hero-bottom{font:500 .86rem/1.4 var(--sans);letter-spacing:0}
+.hero-meta a{font-weight:550}
+.lunar-header,.lunar-caption,.lunar-label{font-family:var(--sans);letter-spacing:.015em;font-weight:550}
+.lunar-header{font-size:.77rem}
+.lunar-caption strong{font:500 1.32rem/1.3 var(--editorial);letter-spacing:-.02em}
+.lunar-caption p{font:400 .78rem/1.4 var(--sans);letter-spacing:0}
+.lunar-label{font-size:.63rem}.moon-control{font:550 .78rem/1.2 var(--sans);letter-spacing:0}
+.lunar-stars{opacity:.62}
+.lunar-scene::before{background:radial-gradient(circle,#c6a66b1d 0%,#aa854d0e 50%,transparent 69%)}
+.section-heading h2{font-size:clamp(2.75rem,4.6vw,4.65rem);font-weight:500;letter-spacing:-.035em;line-height:1.06;max-width:18ch}
+.section-description{font-size:1rem;line-height:1.6}
+.about-copy .about-big{font-size:clamp(1.65rem,2.6vw,2.65rem);font-weight:450;letter-spacing:-.025em;line-height:1.30}
+.about-copy p:not(.about-big){font-size:1.04rem}
+.about-profile .object-top,.about-profile .object-caption{font:550 .8rem/1.2 var(--sans);letter-spacing:0}
+.about-profile .profile-tabs button{font:550 .81rem/1.2 var(--sans)}
+.about-profile .profile-content h3{font-weight:500}
+.about-profile .profile-content p{font-size:.92rem}
+.project-card h3{font-size:clamp(2.25rem,4.2vw,3.85rem);font-weight:500;letter-spacing:-.03em;line-height:1.1}
+.project-meta,.project-count,.visual-caption{font:550 .8rem/1.35 var(--sans);letter-spacing:.01em;text-transform:none}
+.visual-caption>span:last-child{font-size:.75rem}
+.project-description,.project-details{font-size:1rem}
+.tag,.skill-tile,.filter{font-weight:550}
+.filter{font-size:.9rem}
+.project-actions .btn{font-size:.86rem}
+.exp-top h3,.education-card h3,.cert-card h3{font-weight:500}
+.date,.timeline-date{font:550 .87rem/1.45 var(--sans);letter-spacing:0}
+.contact-panel h2{font-size:clamp(2.9rem,5.6vw,5rem);font-weight:500;line-height:1.06}
+@media(max-width:1100px){.nav-links a{font-size:.84rem}.lunar-hero h1{font-size:clamp(4.4rem,8.5vw,7.1rem)}.lunar-hero .name-top{font-size:2rem}.lunar-hero .hero-role{font-size:1.05rem}.hero .btn{font-size:.85rem;padding-inline:13px}}
+@media(max-width:780px){.nav-links a{font-size:1rem}.lunar-hero h1{font-size:clamp(4.65rem,12vw,7rem)}.lunar-hero .name-top{font-size:1.95rem}.lunar-hero .hero-role{font-size:1.18rem}.lunar-hero .hero-lead{font-size:1.1rem}.section-heading h2{font-size:clamp(2.55rem,7vw,4.2rem)}.lunar-hero .hero-intro{font-size:.84rem}.lunar-hero .hero-meta{font-size:.88rem}.hero-bottom{font-size:.78rem}.lunar-header{font-size:.74rem}.lunar-caption p{font-size:.78rem}.contact-panel h2{font-size:3.2rem}.filter{min-height:42px}}
+@media(max-width:490px){body{font-size:16px}.brand{font-size:.92rem}.brand-tag{font-size:.64rem}.lunar-hero h1{font-size:clamp(4rem,12.7vw,5.65rem);margin-bottom:16px}.lunar-hero .name-top{font-size:1.65rem;margin-bottom:5px}.lunar-hero .hero-intro{font-size:.76rem;margin-bottom:15px}.lunar-hero .hero-role{font-size:1rem;gap:5px}.lunar-hero .hero-lead{font-size:1.02rem;line-height:1.5}.lunar-hero .hero-meta{font-size:.8rem}.hero .btn,.contact-panel .btn{font-size:.83rem;min-height:44px;padding:10px 12px}.lunar-hero .hero-inner{gap:18px}.lunar-header{font-size:.68rem}.lunar-caption strong{font-size:1.2rem}.lunar-caption p{font-size:.73rem}.section-heading h2{font-size:2.63rem}.project-card h3{font-size:2.5rem}.contact-panel h2{font-size:2.75rem}.filter{font-size:.79rem;padding:8px 8px}.visual-caption{font-size:.73rem}.visual-caption>span:last-child{font-size:.68rem}}
+@media(max-width:345px){.lunar-hero h1{font-size:3.65rem}.lunar-hero .hero-intro{font-size:.72rem}.section-heading h2{font-size:2.38rem}.hero .btn{font-size:.79rem;padding-inline:10px}.filter{font-size:.71rem;padding-inline:6px}.brand-tag{display:none}.contact-panel h2{font-size:2.5rem}}
+@media(prefers-reduced-motion:reduce){.hero .name-line{transform:none!important;opacity:1!important}}
+.hero-meta a,.text-link,.skill-usage a,.modal-footer a,.footer-inner>a:last-child{display:inline-flex;align-items:center;gap:4px}
+.lunar-caption a svg,.achievement-list svg{vertical-align:middle}

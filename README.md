@@ -19,3 +19,6 @@ The résumé, original portrait, contact links, project sources and live demonst
 
 ## Lunar artwork
 The interactive 3D Moon uses actual LRO colour and elevation data from [NASA Scientific Visualization Studio CGI Moon Kit](https://science.nasa.gov/svs/cgi-moon-kit/) (visualization #4720, Ernie Wright). The two local JPEG files are used by the Three.js scene; the WebP fallback is a rendered view generated with build-source/render_moon.py. Credit: NASA SVS / LRO. The interface, golden orbit guides and lighting are an original artistic treatment.
+
+## Typography
+Self-hosted Source Serif 4 and Source Sans 3 (Adobe, SIL Open Font License 1.1). See the corresponding license text files in the repository root. No third-party font requests at runtime.
