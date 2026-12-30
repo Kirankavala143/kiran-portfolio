@@ -1,6 +1,6 @@
 # Kiran Kumar — AI & Full-stack Portfolio
 
-A responsive AI engineering themed portfolio with real project previews, an interactive engineering focus panel, an interactive SilverHub architecture explanation, project filters and details, skill explorer and accessible light/dark themes.
+A responsive charcoal-and-gold AI engineering portfolio with real project previews, an interactive engineering focus panel, an interactive SilverHub architecture explanation, project filters and details, skill explorer and accessible light/dark themes.
 
 **Live website:** https://kiran-portfolio-fawn.vercel.app/
 
