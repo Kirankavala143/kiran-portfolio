@@ -1,46 +1,18 @@
-# Kiran Kumar Kavala — Developer Portfolio
+# Kiran Kumar Kavala — OBSIDIAN / IMMERSIVE
 
-A responsive, pre-rendered React portfolio, enhanced by Motion for React, featuring my internship at WinR Technologies and full-stack and AI application projects.
+Original cinematic portfolio redesign on the existing static Vercel / GitHub Pages deployment.
+The React app is pre-rendered for search engines and works with content available without WebGL.
 
-**Live portfolio:** https://kiran-portfolio-fawn.vercel.app/
+## Build locally
 
-## Featured projects
+1. Unzip `portfolio-source.zip` in the repository root (it creates `build-source/`).
+2. Run `cd build-source && npm ci && npm run build`.
+3. Run `npm run preview`, then open http://localhost:8000. The output is `index.html`, `portfolio.js`, and the lazy `scene.js`; CSS and images live at the repository root. Commit rebuilt static files and archive if modifying the source.
 
-- **SilverHub** — collaborative e-commerce application at WinR Technologies. The portfolio shows a conceptual architecture diagram, not confidential company screenshots.
-- [Job Hunt AI](https://github.com/Kirankavala143/job-hunt-agent) — resume-powered job discovery and matching.
-- [DocChat](https://github.com/Kirankavala143/docchat-rag) — RAG-based document Q&A with source citations.
+## Architecture
+- React + Motion: UI controls, project filters, project screenshot dialogs, accessible navigation, interactive skill categories, magnetic links.
+- Three.js: original procedural observatory, textured moon shader, architectural silhouettes, fog, particles and pointer/scroll camera movements. Rendering pauses offscreen or on hidden tabs; DPR and frame rate are capped, reduced-motion and mobile devices get a CSS-only static fallback.
+- GSAP ScrollTrigger: editorial character reveals, image and milestone transitions, hero parallax; Lenis manages wheel smoothing on motion-enabled devices. Scroll triggers, ticker, observers, renderer and scene geometries/materials are cleaned up on unmount.
+- Real project screenshots from the public Job Hunt AI and DocChat repositories. SilverHub's silver study/architecture illustration is not a screenshot and no confidential company data is included.
 
-The Job Hunt AI and DocChat preview images are actual public screenshots from their GitHub READMEs. Job Hunt AI's screenshot was cropped to remove browser chrome. No simulated product screens are used.
-
-## Run the deployed site locally
-
-The root is pre-rendered HTML, bundled React/Motion JavaScript and CSS, so the existing static Vercel and GitHub Pages hosting paths require no build configuration changes.
-
-```bash
-git clone https://github.com/Kirankavala143/kiran-portfolio.git
-cd kiran-portfolio
-python -m http.server 8000
-```
-
-Open http://localhost:8000/.
-
-## Edit and rebuild the source
-
-Extract `portfolio-source.zip` into the repository root. It contains the source under `build-source/`, including the locked dependencies, React components, browser entry, static render entry and build script.
-
-```bash
-cd build-source
-npm ci
-npm run build
-npm run preview
-```
-
-Edit `build-source/App.jsx` for components and data, or `portfolio.css` for the site design. The build emits `index.html` and `portfolio.js` in the repository root. Commit the updated production assets and a refreshed source archive together.
-
-Motion effects respect system reduced-motion settings. The site includes keyboard-accessible navigation, persistent light/dark theme, interactive profile views, project filters, screenshot lightboxes, expandable technical details, a skills explorer and copy-email control.
-
-## Contact
-
-- [Email](mailto:kavalakiran98@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/kiran-kavala/)
-- [GitHub](https://github.com/Kirankavala143)
+The résumé, original portrait, contact links, project sources and live demonstrations are preserved. The deployed site URL is https://kiran-portfolio-fawn.vercel.app/.
